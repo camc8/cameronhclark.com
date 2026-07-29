@@ -149,6 +149,31 @@ const jsonLd = {
       ],
       sameAs: ['https://github.com/camc8'],
     },
+    {
+      '@type': 'SoftwareSourceCode',
+      '@id': `${SITE_URL}/#supafleet`,
+      name: 'Supafleet',
+      description:
+        'Open-source self-hosted Supabase fleet manager for running multiple isolated Supabase instances on a single VPS.',
+      url: 'https://supafleet.camc8.com',
+      codeRepository: 'https://github.com/camc8/supafleet',
+      author: { '@id': PERSON_ID },
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+    },
+    {
+      '@type': 'SoftwareSourceCode',
+      '@id': `${SITE_URL}/#blurst`,
+      name: 'Blurst',
+      description:
+        'Open-source React image lightbox that opens on the first frame, reusing the cached thumbnail as a blurred placeholder before the full-resolution image decodes.',
+      url: 'https://blurst.vercel.app',
+      codeRepository: 'https://github.com/camc8/blurst',
+      programmingLanguage: 'TypeScript',
+      runtimePlatform: 'React',
+      license: 'https://opensource.org/licenses/MIT',
+      author: { '@id': PERSON_ID },
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+    },
   ],
 }
 
@@ -304,6 +329,49 @@ export default function Home() {
                 </a>
                 <a
                   href="https://supafleet.camc8.com/demo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs text-neutral-400 hover:text-neutral-700 transition-colors"
+                >
+                  Live demo →
+                </a>
+              </div>
+            </div>
+
+            <div className="group">
+              <a
+                href="https://blurst.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-serif text-lg font-semibold text-neutral-900 mb-1 hover:text-neutral-600 transition-colors"
+              >
+                Blurst
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-neutral-400">
+                  <path d="M7 7h10v10" /><path d="M7 17 17 7" />
+                </svg>
+              </a>
+              <p className="text-sm text-neutral-500 leading-relaxed">
+                Open-source React image lightbox that opens on the first frame. It reuses the thumbnail the browser already cached as a blurred placeholder, then swaps in the full-resolution image once it decodes. Pinch to zoom, swipe to dismiss, 7 kB gzipped, no dependencies.
+              </p>
+              <div className="flex gap-3 mt-3">
+                <a
+                  href="https://github.com/camc8/blurst"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs text-neutral-400 hover:text-neutral-700 transition-colors"
+                >
+                  GitHub →
+                </a>
+                <a
+                  href="https://www.npmjs.com/package/blurst"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs text-neutral-400 hover:text-neutral-700 transition-colors"
+                >
+                  npm →
+                </a>
+                <a
+                  href="https://blurst.vercel.app"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-xs text-neutral-400 hover:text-neutral-700 transition-colors"
